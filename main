@@ -1,3 +1,5 @@
+#include <Arduino.h>
+
 //     Led state
 const byte led_error = 13;
 const byte led_state = 12;
